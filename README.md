@@ -11,6 +11,11 @@ Komponenten für Menü und Brotkrumen.
 > REDAXO 6 – ohne Rücksicht auf die Version für REDAXO 5. Die pflegt Friends Of REDAXO weiter unter
 > [FriendsOfREDAXO/navigation_array](https://github.com/FriendsOfREDAXO/navigation_array) und im Installer.
 
+## So sieht es aus
+
+![Menü auf fluid.klxm.de mit aufgeklapptem Bereich „REDAXO 6“ – gebaut aus navigation_array](docs/screenshots/menu.png)
+
+
 ## Installation
 
 REDAXO 6 installiert AddOns mit Composer:
