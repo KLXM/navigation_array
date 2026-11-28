@@ -4,6 +4,8 @@ Die Navigation als Baum typisierter Einträge: Kategorien (auf Wunsch mit ihren 
 Daten – die Ausgabe bleibt ganz bei dir. Dazu Brotkrumen, strukturierte Daten (Schema.org `BreadcrumbList`) und zwei
 Komponenten für Menü und Brotkrumen.
 
+> **Kompatibel mit [fluid](https://github.com/KLXM/fluid)**, dem Bearbeiten direkt auf der Website für REDAXO 6. navigation_array funktioniert auch ohne fluid. Mit [fluid plus](https://github.com/KLXM/fluid_plus) ist es eingebunden: die Menüs der Kits bauen darauf auf, Änderungen im Seitenbaum erscheinen sofort.
+
 > [!NOTE]
 > Diese Fassung für REDAXO 6 (noch in Entwicklung) ist ein AddOn von KLXM, neu gebaut für PHP 8.5 und die API von
 > REDAXO 6 – ohne Rücksicht auf die Version für REDAXO 5. Die pflegt Friends Of REDAXO weiter unter
