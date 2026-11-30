@@ -1,5 +1,11 @@
 # Navigation Array für REDAXO 6
 
+> [!IMPORTANT]
+> **Nachfolger: [nav](https://github.com/KLXM/nav)** (`klxm/nav`). nav liefert dieselbe Navigation als Baum typisierter
+> Einträge, dazu Werkzeuge wie `flatten()`, `branch()`, `siblings()`, Datensätze als Einträge, Menütitel und Link-Ziele
+> sowie den Start je Website mit routes. navigation_array bekommt nur noch Fehlerkorrekturen. Umstieg: siehe
+> [„Umstieg von navigation_array“](https://github.com/KLXM/nav#umstieg-von-navigation_array) – die Metafelder bleiben.
+
 Die Navigation als Baum typisierter Einträge: Kategorien (auf Wunsch mit ihren Artikeln), der aktuelle Pfad und eigene
 Daten – die Ausgabe bleibt ganz bei dir. Dazu Brotkrumen, strukturierte Daten (Schema.org `BreadcrumbList`) und zwei
 Komponenten für Menü und Brotkrumen.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0-beta.3 – 2026-11-30
+
+- Hinweis auf den Nachfolger [nav](https://github.com/KLXM/nav) (`klxm/nav`). navigation_array bekommt nur noch Fehlerkorrekturen.
+
 ## 1.0.0-beta.2 – 2026-11-27
 
 - Meta-Feld „Nicht in der Navigation zeigen“ auf Deutsch und Englisch.
