@@ -1,6 +1,6 @@
 {
     "name": "klxm/navigation_array",
-    "description": "Navigation als Array für REDAXO 6: Kategorien und Artikel mit Hierarchie, Filter, Brotkrumen und JSON-LD – die Ausgabe bleibt bei dir",
+    "description": "Navigation as an array for REDAXO 6: categories and articles with hierarchy, filters, breadcrumbs and JSON-LD – the output stays yours",
     "homepage": "https://github.com/KLXM/navigation_array",
     "type": "redaxo-addon",
     "license": "MIT",
